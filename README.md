@@ -75,7 +75,7 @@ Certified: Google Data Analytics (Coursera, 2022)
 <!--START_PROJECTS-->
 | Project | What it is | Stack | Last push |
 | --- | --- | --- | --- |
-| [**kartu-hafalan-s7**](https://github.com/yyoel/kartu-hafalan-s7) | Spaced-repetition flashcards for UT S7 practice questions | HTML | 2026-12-04 |
+| [**kartu-hafalan-s7**](https://github.com/yyoel/kartu-hafalan-s7) | Spaced-repetition flashcards for UT S7 practice questions | HTML | 2026-12-05 |
 | [**ulauncher-pomodoro**](https://github.com/yyoel/ulauncher-pomodoro) | A full-featured Pomodoro timer extension for Ulauncher with focus and break cycles, desktop notifications, and audio alerts. | Python | 2026-08-21 |
 
 **Contributing to other projects**
