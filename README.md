@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yulius-yoel/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:yoelyulius@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/yyoel97" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://www.threads.com/@yuliusyoel" target="_blank"><img alt="Threads" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>I move data from "where it lives" to "where it's useful", and try to keep it correct on the way. 🚚📊</i></p>
@@ -37,22 +37,10 @@ Certified: Google Data Analytics (Coursera, 2022)
 
 </details>
 
-## 🧭 How my pipelines flow
-
-```text
- Oracle / APIs / files
-        │  CDC · event-driven ingestion
-        ▼
- Azure Data Factory ──▶ ADLS + Delta (Unity Catalog)
-                              │  PySpark · validation
-                              ▼
-                  CosmosDB APIs · BI dashboards
-```
-
 ## 🔧 What I work on
 
-- **Change Data Capture:** Debezium pipelines landing changes in Delta tables (Unity Catalog) for near real-time analytics
-- **Azure ingestion:** event-driven Data Factory pipelines loading 20+ Oracle tables into ADLS, validated in Databricks
+- **Change Data Capture:** streaming database changes into lakehouse tables for near real-time analytics
+- **Cloud ingestion:** event-driven and batch pipelines moving data from operational databases, APIs and files with automated validation
 - **Spark performance:** partitioning, broadcast joins and cluster tuning to make slow PySpark jobs fast
 
 ## 🛠 Tech Stack
@@ -97,7 +85,7 @@ Certified: Google Data Analytics (Coursera, 2022)
 
 ## 🤝 Let's connect
 
-Always happy to talk data engineering, pipelines or Spark war stories. Reach me on [LinkedIn](https://www.linkedin.com/in/yulius-yoel/) or [email](mailto:yoelyulius@gmail.com).
+Always happy to talk data engineering, pipelines or Spark war stories. Reach me on [LinkedIn](https://www.linkedin.com/in/yulius-yoel/), [Threads](https://www.threads.com/@yuliusyoel) or [email](mailto:yoelyulius@gmail.com).
 
 <!-- markdownlint-enable MD033 MD013 MD022 -->
 <!--
